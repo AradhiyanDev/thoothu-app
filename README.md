@@ -29,3 +29,4 @@ flutter run --dart-define-from-file=config.json
 Feature-first Clean Architecture with `data`, `domain` and `presentation` layers.
 UI never talks to Supabase directly; cubits call use cases, use cases call
 repository contracts, and repository implementations own the data sources.# thoothu-app
+# thoothu-app
