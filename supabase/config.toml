@@ -1,0 +1,20 @@
+# Supabase project configuration for the Thoothu backend.
+#
+# Local development:
+#   supabase start
+#   supabase db reset
+#   supabase functions serve --env-file supabase/functions/.env.local
+#
+# The notification functions are invoked by a database trigger over pg_net,
+# not by the Flutter client, so they do not accept user JWTs. They verify the
+# x-webhook-secret header against THOOTHU_WEBHOOK_SECRET instead.
+project_id = "thoothu"
+
+[functions.send-letter-notification]
+verify_jwt = false
+
+[functions.send-reply-notification]
+verify_jwt = false
+
+[functions.send-partner-notification]
+verify_jwt = false

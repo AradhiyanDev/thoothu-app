@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "272719452785",
+    "project_id": "thoothu",
+    "storage_bucket": "thoothu.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:272719452785:android:513cc309cde0bef85759d0",
+        "android_client_info": {
+          "package_name": "com.thoothu.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCxpzjuNj-PptMOnEgK4BOSLepH-n0YoHw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
